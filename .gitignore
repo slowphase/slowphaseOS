@@ -1,0 +1,25 @@
+# Build output and caches
+.pio/
+**/.pio/
+/build/
+/dist/
+/release/
+*.pyc
+__pycache__/
+.DS_Store
+
+# Generated during the slowphaseOS build
+slowphaseOS/include/webFiles.h
+slowphaseOS/include/current_year.h
+slowphaseOS/embedded_resources/web_interface/checksum.sha256
+slowphaseOS/Bruce-*.bin
+slowphaseOS/lib/mquickjs_headers/mqjs_stdlib_generator
+slowphaseOS/lib/mquickjs_headers/mqjs_stdlib_generator.exe
+
+# Signing keys and device backups must never be committed
+*.seed
+*.pem
+*.key
+*backup*.bin
+*full-flash*.bin
+*-full-8MB-*.bin

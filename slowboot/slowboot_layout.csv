@@ -1,0 +1,10 @@
+# slowboot layout (docs/SLOWBOOT.md, section 2). slowboot sized by the 85% rule:
+# the Stage 3 build measured 445,264 bytes, so 0x80000 (512 KB) would be 85% full before
+# the installer is added; 0xA0000 (640 KB) leaves room (about 68%).
+# Name,     Type, SubType,  Offset,   Size
+nvs,        data, nvs,      0x9000,   0x5000
+otadata,    data, ota,      0xE000,   0x2000
+slowboot,   app,  factory,  0x10000,  0xA0000
+slowph,     app,  ota_0,    0xB0000,  0x6D0000
+spiffs,     data, spiffs,   0x780000, 0x70000
+coredump,   data, coredump, 0x7F0000, 0x10000

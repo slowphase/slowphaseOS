@@ -1,0 +1,21 @@
+[submodule "slowphaseOS/lib/DisplayDrivers"]
+	path = slowphaseOS/lib/DisplayDrivers
+	url = https://github.com/bmorcelli/DisplayDrivers
+[submodule "slowphaseOS/lib/SensorLib"]
+	path = slowphaseOS/lib/SensorLib
+	url = https://github.com/lewisxhe/SensorLib
+[submodule "slowphaseOS/lib/XPowersLib"]
+	path = slowphaseOS/lib/XPowersLib
+	url = https://github.com/lewisxhe/XPowersLib
+[submodule "slowphaseOS/lib/ESP32_Button"]
+	path = slowphaseOS/lib/ESP32_Button
+	url = https://github.com/bmorcelli/ESP32_Button
+[submodule "slowphaseOS/lib/RotaryEncoder"]
+	path = slowphaseOS/lib/RotaryEncoder
+	url = https://github.com/mathertel/RotaryEncoder
+[submodule "slowphaseOS/lib/Adafruit-PN532"]
+	path = slowphaseOS/lib/Adafruit-PN532
+	url = https://github.com/BruceDevices/Adafruit-PN532_Bruce
+[submodule "slowphaseOS/lib/Adafruit-BusIO"]
+	path = slowphaseOS/lib/Adafruit-BusIO
+	url = https://github.com/BruceDevices/Adafruit-BusIO_Bruce
