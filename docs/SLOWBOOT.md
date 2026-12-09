@@ -34,9 +34,9 @@ See [PARTITIONS.md](PARTITIONS.md). In short: stock bootloader at `0x0`, table a
 |---|---|---|
 | Config: Firmware: **Open slowboot** | `esp_ota_set_boot_partition(factory)` (erases `otadata`), restart | whenever slowphaseOS runs |
 | **S** held at power-on | checked early in slowphaseOS start-up; same action | whenever slowphaseOS gets that far |
-| Automatic | bootloader: `otadata` blank or invalid, ota_0 invalid, or a trial image aborted | always |
-| **USB** | `esptool ... erase-region 0xE000 0x2000` (erases only `otadata`) | always, independent of the firmware |
-| Full reflash or backup restore | `esptool write-flash` | always |
+| Automatic | bootloader: `otadata` blank or invalid, ota_0 invalid, or a trial image aborted | whenever the bootloader and slowboot are intact |
+| **USB** | `esptool ... erase-region 0xE000 0x2000` (erases only `otadata`) | through the ROM download mode, independent of the firmware |
+| Full reflash or backup restore | `esptool write-flash` | through the ROM download mode, independent of the firmware and slowboot |
 
 ## 5. Update transaction
 

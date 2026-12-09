@@ -68,6 +68,6 @@ python3 -m esptool --chip esp32s3 --port PORT --baud 921600 write-flash --flash-
 
 ## If esptool cannot connect
 
-Use the ESP32-S3's built-in **download mode**: switch the Cardputer off, hold **G0**, switch it on (or plug in USB), then release G0. The screen stays dark. This mode lives in the chip's ROM. slowphaseOS and slowboot never change it, never touch the bootloader and never write eFuses, so it is always available.
+Use the ESP32-S3's built-in **download mode**: switch the Cardputer off, hold **G0**, switch it on (or plug in USB), then release G0. The screen stays dark. This mode lives in the chip's ROM. slowphaseOS and slowboot never change it, never touch the bootloader and never write eFuses, so it remains available independently of them. That keeps the standard recovery route open; it is not a guarantee that every recovery attempt will succeed (a faulty cable or USB port, a damaged board or flash chip, or an interrupted write can still get in the way).
 
 If the port still does not appear, try another USB cable (some only charge) and another USB port.

@@ -2,7 +2,7 @@
 
 This guide installs slowphaseOS and slowboot on an **M5Stack Cardputer ADV** over USB with `esptool`, the standard Espressif flashing tool. It works the same on macOS, Windows and Linux.
 
-> **Pre-release.** These exact binaries have not been tested on a physical device. The steps below start with a full backup so you can always go back.
+> **Pre-release.** These exact binaries have not been tested on a physical device. The steps below start with a full backup, so you have a copy of your current flash to restore.
 
 Installing replaces everything on the Cardputer's internal flash: the firmware you have now, its settings and its saved Wi-Fi networks. Files on the SD card are not touched.
 
@@ -57,7 +57,7 @@ Connect the Cardputer and switch it on.
 
 In the commands below, replace `PORT` with your port.
 
-If esptool cannot connect, put the Cardputer into **download mode**: switch it off, hold the **G0** button, switch it on (or plug in USB) while holding G0, then release. The screen stays dark in download mode. This mode is built into the chip and always available; slowphaseOS does not change it. After flashing, switch the Cardputer off and on again to leave download mode.
+If esptool cannot connect, put the Cardputer into **download mode**: switch it off, hold the **G0** button, switch it on (or plug in USB) while holding G0, then release. The screen stays dark in download mode. This mode is built into the chip's ROM and works independently of slowphaseOS and slowboot, which do not change it. After flashing, switch the Cardputer off and on again to leave download mode.
 
 ## 4. Back up the whole flash
 
