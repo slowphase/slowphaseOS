@@ -258,7 +258,7 @@ The guide covers:
 - Firmware updates
 - USB recovery
 
-Firmware packages will be available through [GitHub Releases](https://github.com/slowphase/slowphaseOS/releases).
+Firmware packages are available through [GitHub Releases](https://github.com/slowphase/slowphaseOS/releases).
 
 Always make a full backup before installing.
 
